@@ -12,7 +12,7 @@ public class GiocoController {
     private GiocoView view;
 
     public GiocoController(List<Giocatore> giocatori, Tabellone tabellone, GiocoView view){
-        this.partita = new Partita(giocatori, tabellone);
+        this.partita = new Partita(giocatori);
         this.view = view;
     }
 

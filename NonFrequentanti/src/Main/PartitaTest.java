@@ -12,7 +12,7 @@ public class PartitaTest {
         Giocatore g1 = new Giocatore("Alice");
         Giocatore g2 = new Giocatore("Bob");
         Tabellone t = new Tabellone();
-        Partita partita = new Partita(Arrays.asList(g1,g2), t);
+        Partita partita = new Partita(Arrays.asList(g1,g2));
 
         g1.muovi(3);
         assertEquals(3, g1.getPosizione());
@@ -24,7 +24,7 @@ public class PartitaTest {
         Giocatore g2 = new Giocatore("Bob");
         Tabellone t = new Tabellone();
         t.setCaselle(2, new CasellaSalto(2, 4));
-        Partita partita = new Partita(Arrays.asList(g1,g2), t);
+        Partita partita = new Partita(Arrays.asList(g1,g2));
 
         g1.salta(2);
         t.getCasella(2).effetto(g1, partita);

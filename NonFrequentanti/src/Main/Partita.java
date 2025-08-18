@@ -1,7 +1,5 @@
 package Main;
 
-import Main.*;
-
 import java.util.List;
 
 /**
@@ -16,13 +14,13 @@ public class Partita {
 
     /**
      * Crea una nuova partita
+     *
      * @param giocatori lista dei giocatori
-     * @param tabellone tabellone di gioco
      */
 
-    public Partita(List<Giocatore> giocatori, Tabellone tabellone){
+    public Partita(List<Giocatore> giocatori){
         this.giocatori = giocatori;
-        this.tabellone = tabellone;
+        this.tabellone = new Tabellone();
         this.dado = new Dado();
         this.turnoCorrente=0;
         this.finita = false;
